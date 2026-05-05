@@ -7,5 +7,6 @@ import { ProfileService } from './profile.service';
 @Module({
   providers: [UsersService, ProfileService],
   controllers: [UsersController, ProfileController],
+  exports: [ProfileService],
 })
 export class UsersModule {}
